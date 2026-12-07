@@ -6,7 +6,7 @@
 
 ## 在线地址
 
-- 页面入口：<https://www.meewoo.me/>
+- 页面入口：<https://previous.meewoo.me/>
 
 （打开即用，无需安装或下载依赖。）
 
